@@ -1,0 +1,7 @@
+{
+  "total_rows": 38820,
+  "series_count": 20,
+  "training_rows": 37700,
+  "validation_rows": 560,
+  "test_rows": 560
+}

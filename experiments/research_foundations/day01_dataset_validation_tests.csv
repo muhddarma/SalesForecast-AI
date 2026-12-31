@@ -1,0 +1,9 @@
+test_case,expected_acceptance,actual_acceptance,passed,message
+Valid dataset,True,True,True,Accepted
+Negative sales,False,False,True,Negative sales values.
+Duplicate observation,False,False,True,Duplicate series-day records.
+Missing target,False,False,True,Required dataset fields contain missing values.
+Nonconsecutive days,False,False,True,Nonconsecutive historical days.
+Missing required column,False,False,True,Required dataset columns are missing.
+Invalid split boundaries,False,False,True,Invalid chronological boundaries.
+Valid chronological split,True,True,True,Accepted

@@ -1,0 +1,36 @@
+integrity_check,passed
+Three required raw files available,True
+Original raw fingerprints unchanged,True
+All required dataset schemas valid,True
+Historical calendar contains 1941 days,True
+Historical dates are consecutive,True
+Original sales identifiers unique,True
+Twenty product series selected,True
+Selected product identifiers unique,True
+Selection used training-period columns,True
+Selected products satisfy activity threshold,True
+Selected store correct,True
+Selected category correct,True
+Processed dataset contains 38820 records,True
+Every series contains 1941 observations,True
+No duplicate series-day observations,True
+No missing sales targets,True
+All sales targets nonnegative,True
+All sales targets integer-valued,True
+Training partition contains 37700 records,True
+Validation partition contains 560 records,True
+Test partition contains 560 records,True
+Chronological boundaries correct,True
+Experimental partitions independent,True
+Calendar merge preserved observation count,True
+Available selling prices positive,True
+Processed dataset fingerprint verified,True
+Processed sales round-trip verified,True
+Six research figures verified,True
+Four reusable source modules verified,True
+Standalone source execution passed,True
+Eight dataset validation tests passed,True
+Incorrect fingerprint correctly rejected,True
+Research findings documented,True
+Research limitations documented,True
+No forecasting models trained on Day 1,True

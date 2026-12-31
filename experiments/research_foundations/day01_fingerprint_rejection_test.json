@@ -1,0 +1,6 @@
+{
+  "test": "Incorrect dataset fingerprint",
+  "expected_rejection": true,
+  "actual_rejection": true,
+  "passed": true
+}

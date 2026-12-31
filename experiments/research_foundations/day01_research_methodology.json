@@ -1,0 +1,30 @@
+{
+  "project": "SalesForecast-AI",
+  "research_day": 1,
+  "research_design": "Controlled comparative retail forecasting",
+  "target": "Observed daily unit sales",
+  "forecast_horizon": 28,
+  "primary_planned_metrics": [
+    "MAE",
+    "RMSE",
+    "WAPE",
+    "MASE",
+    "RMSSE",
+    "Forecast bias"
+  ],
+  "planned_models": [
+    "Seasonal naive",
+    "Moving average",
+    "Exponential smoothing",
+    "SARIMA",
+    "Linear regression",
+    "Random Forest",
+    "XGBoost",
+    "LSTM"
+  ],
+  "selection_policy": "Training-only product selection and validation-based model selection",
+  "test_policy": "Reserve final 28 days for final evaluation; do not tune using test outcomes.",
+  "forecast_protocol": "Fixed-origin 28-day forecasting; rolling one-step experiments must be reported separately.",
+  "future_covariate_policy": "Use future explanatory variables only when availability at the forecast origin is justified.",
+  "day01_models_trained": 0
+}

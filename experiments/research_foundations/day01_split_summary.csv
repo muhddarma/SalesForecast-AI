@@ -1,0 +1,4 @@
+split,series_count,day_count,observation_count,first_day,last_day,start_date,end_date
+train,20,1885,37700,1,1885,2011-01-29,2016-03-27
+validation,20,28,560,1886,1913,2016-03-28,2016-04-24
+test,20,28,560,1914,1941,2016-04-25,2016-05-22

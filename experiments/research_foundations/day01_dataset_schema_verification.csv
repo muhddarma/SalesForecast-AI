@@ -1,0 +1,4 @@
+dataset,column_count,schema_valid
+sales,1947,True
+calendar,14,True
+prices,4,True

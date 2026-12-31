@@ -1,0 +1,11 @@
+finding_id,finding,evidence
+F01,"The original sales file contains 30,490 product-store series.",Original sales metadata
+F02,"The selected store-category combination contains 1,437 candidates.",Training-period candidate inventory
+F03,The experimental subset contains 20 selected product series.,Selected series manifest
+F04,"The processed dataset contains 38,820 daily observations.",Processed dataset manifest
+F05,"The training partition contains 37,700 observations.",Chronological split summary
+F06,The validation and test partitions each contain 560 observations.,Chronological split summary
+F07,The training zero-sales rate is 13.86%.,Training zero-sales analysis
+F08,The training missing-price rate is 3.40%.,Training missing-price analysis
+F09,No overlapping series-day records were detected between experimental partitions.,Split overlap verification
+F10,The exported source modules successfully loaded and partitioned the dataset in a fresh Python process.,Standalone source execution test

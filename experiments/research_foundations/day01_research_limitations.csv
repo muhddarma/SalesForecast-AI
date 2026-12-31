@@ -1,0 +1,13 @@
+limitation_id,limitation,description
+L01,Limited product subset,Only twenty selected product-store series are investigated.
+L02,Single retail store,The experiment focuses on store CA_1.
+L03,Single product category,Only the FOODS category is investigated.
+L04,Selection bias,Training-period activity-based selection favors relatively active products.
+L05,Observed sales versus demand,Observed sales do not necessarily represent unconstrained customer demand.
+L06,Missing selling prices,Missing prices require careful treatment during subsequent feature engineering.
+L07,Future price availability,Historical price records do not establish that future prices are known at forecast time.
+L08,Historical dataset,Historical Walmart sales may not represent current retail conditions.
+L09,Dataset provenance scope,"Locally recorded hashes establish file identity relative to this run, not independent authenticity."
+L10,No forecasting evaluation,No forecasting model is trained or evaluated during Day 1.
+L11,External generalization,The selected US retail data do not establish equivalent forecasting performance in Nigeria or other markets.
+L12,Redistribution restrictions,Original dataset contents remain subject to applicable M5 competition terms.
