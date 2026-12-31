@@ -249,3 +249,11 @@ kaggle.json
 .venv/
 __pycache__/
 .ipynb_checkpoints/
+
+# Day 2 restricted derived research data
+**/day02_daily_aggregate_sales.csv
+**/day02_product_rolling_statistics.csv
+**/day02_aggregate_rolling_statistics.csv
+**/day02_aggregate_stl_components.csv
+**/day02_product_stl_components.csv
+**/day02_weekly_price_changes.csv
