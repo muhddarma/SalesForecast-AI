@@ -1,0 +1,4 @@
+filename,size_bytes,sha256,source,acquisition_method,recorded_at_utc,hashing_seconds
+sales_train_evaluation.csv,121736518,4b4a47c44c38380d2a9168216fea8c9ff2f31b1ddb772f8a0995952a038b8aa0,https://www.kaggle.com/competitions/m5-forecasting-accuracy/data,Manual download from Kaggle,2026-12-31T10:39:38.578882+00:00,1.7311384610000005
+calendar.csv,103469,d12b5914ef03e66649adf5dd9e996e6602251c22b7a6af8f1f7e3aa12f8860f5,https://www.kaggle.com/competitions/m5-forecasting-accuracy/data,Manual download from Kaggle,2026-12-31T10:39:38.940461+00:00,0.36064635399998224
+sell_prices.csv,203395785,9da3ad1f8b8ccacdbdc70612191dd375ec24a4ac6625c24b75b3bc60b0bed2ef,https://www.kaggle.com/competitions/m5-forecasting-accuracy/data,Manual download from Kaggle,2026-12-31T10:39:40.369433+00:00,1.4281364629998734
