@@ -1,0 +1,17 @@
+test,passed
+Manual trailing mean,True
+Manual trailing standard deviation,True
+Lagged mean excludes current value,True
+Lagged rolling warmup,True
+Smooth demand classification,True
+Intermittent demand classification,True
+Average demand interval,True
+Zero-only demand handled,True
+Negative sales rejected,True
+Invalid rolling window rejected,True
+STL reconstruction,True
+Seasonal strength valid range,True
+ACF output length,True
+PACF output length,True
+ACF zero lag,True
+Constant stationarity input handled,True

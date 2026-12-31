@@ -1,0 +1,13 @@
+finding_id,topic,finding
+F01,Historical dataset,The original Day 1 dataset and partition fingerprints were verified.
+F02,Training analysis,"Exploratory analysis used 37,700 training observations."
+F03,Weekday sales,Sunday had the highest mean aggregate daily sales.
+F04,Lowest weekday sales,Wednesday had the lowest mean aggregate daily sales.
+F05,Aggregate seasonal strength,Estimated weekly seasonal strength was 0.7306.
+F06,Aggregate trend strength,Estimated trend strength was 0.7177.
+F07,Product seasonality,FOODS_3_252_CA_1_evaluation had the highest estimated weekly seasonal strength.
+F08,Weekly autocorrelation,Aggregate lag-7 autocorrelation was 0.7591.
+F09,Stationarity,1 of 20 original series had joint test results consistent with level stationarity.
+F10,Price-sales association,16 of 19 defined Spearman correlations were negative.
+F11,Demand classification,Smooth was the most frequent descriptive demand category.
+F12,Source verification,16 source unit tests passed.

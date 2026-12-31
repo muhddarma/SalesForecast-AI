@@ -1,0 +1,9 @@
+{
+  "rolling_rows": 140,
+  "decomposition_rows": 140,
+  "acf_values": 29,
+  "pacf_values": 15,
+  "demand_defined": true,
+  "stationarity_completed": true,
+  "reconstruction_verified": true
+}

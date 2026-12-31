@@ -1,0 +1,3 @@
+event_present,observations,mean_sales,median_sales,standard_deviation
+False,1731,499.3102253032929,471.0,167.86338790644305
+True,154,495.3051948051948,478.5,192.5334476644764

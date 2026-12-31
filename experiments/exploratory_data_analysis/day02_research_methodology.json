@@ -1,0 +1,30 @@
+{
+  "research_day": 2,
+  "analysis_partition": "train",
+  "training_observations": 37700,
+  "maximum_analysis_day": 1885,
+  "historical_dataset_sha256": "4749b01788b7774f4741c2b0b07b4b80fa71f2c78b05482c9939a3cd9cfc8226",
+  "rolling_windows": [
+    7,
+    28,
+    90
+  ],
+  "stl_period": 7,
+  "stl_robust": true,
+  "acf_maximum_lag": 56,
+  "pacf_maximum_lag": 28,
+  "pacf_method": "ywm",
+  "adf_regression": "c",
+  "adf_autolag": "AIC",
+  "kpss_regression": "c",
+  "kpss_lags": "auto",
+  "stationarity_alpha": 0.05,
+  "price_analysis": "Pairwise complete Pearson and Spearman correlations",
+  "adi_threshold": 1.32,
+  "cv_squared_threshold": 0.49,
+  "demand_variance_ddof": 1,
+  "causal_claims": false,
+  "validation_used_for_eda": false,
+  "test_used_for_eda": false,
+  "models_trained": 0
+}

@@ -1,0 +1,15 @@
+limitation_id,limitation,description
+L01,Restricted product subset,Only twenty relatively active product series are investigated.
+L02,Single store,Results are restricted to CA_1.
+L03,Single product category,Only FOODS products are included.
+L04,Observed sales,Observed sales do not necessarily represent unconstrained demand.
+L05,Weekly STL period,A seven-day STL period does not capture every seasonal structure.
+L06,Descriptive decomposition,Full-training STL components are not leakage-safe historical features.
+L07,Stationarity assumptions,ADF and KPSS results depend on model assumptions and test settings.
+L08,Multiple statistical tests,Product-level stationarity tests are exploratory and unadjusted.
+L09,Correlation versus causation,Price-sales correlations do not establish causal price effects.
+L10,Price availability,Historical prices may not be known at future forecast origins.
+L11,Calendar confounding,Event and SNAP associations may reflect other temporal influences.
+L12,Demand classification thresholds,ADI and CV squared thresholds are descriptive heuristics.
+L13,Historical data,Historical sales may not reflect current retail conditions.
+L14,No forecasting comparison,No forecasting model was trained or evaluated during Day 2.

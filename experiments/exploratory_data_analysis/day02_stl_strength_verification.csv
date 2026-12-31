@@ -1,0 +1,3 @@
+component,defined_values,undefined_values,range_valid
+seasonal_strength,20,0,True
+trend_strength,20,0,True

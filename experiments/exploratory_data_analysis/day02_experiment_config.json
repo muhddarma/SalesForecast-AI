@@ -1,0 +1,24 @@
+{
+  "project": "SalesForecast-AI",
+  "research_day": 2,
+  "random_seed": 42,
+  "analysis_partition": "train",
+  "training_end_day": 1885,
+  "training_observations": 37700,
+  "series_count": 20,
+  "seasonal_period": 7,
+  "rolling_windows": [
+    7,
+    28,
+    90
+  ],
+  "maximum_acf_lag": 56,
+  "maximum_pacf_lag": 28,
+  "stationarity_alpha": 0.05,
+  "stl_robust": true,
+  "representative_series": "FOODS_3_090_CA_1_evaluation",
+  "historical_dataset_sha256": "4749b01788b7774f4741c2b0b07b4b80fa71f2c78b05482c9939a3cd9cfc8226",
+  "historical_archive_sha256": "04f1f038b1d65a2a9a866b624fab0f0a8b5bb12cd36fee718ce17ad9200de329",
+  "models_trained": 0,
+  "figure_dpi": 300
+}
