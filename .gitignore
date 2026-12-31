@@ -221,3 +221,31 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Restricted research datasets
+data/raw/
+data/processed/
+datasets/
+private_data/
+data/manifests/day01_selected_series_manifest.csv
+data/manifests/day01_split_manifest.csv
+
+# Original M5 files
+sales_train_evaluation.csv
+sales_train_validation.csv
+calendar.csv
+sell_prices.csv
+
+# Private research archives
+*.zip
+
+# Credentials
+kaggle.json
+.env
+.env.*
+!.env.example
+
+# Python environments and caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
