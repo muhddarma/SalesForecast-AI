@@ -257,3 +257,21 @@ __pycache__/
 **/day02_aggregate_stl_components.csv
 **/day02_product_stl_components.csv
 **/day02_weekly_price_changes.csv
+
+# Day 3 restricted forecast records
+**/day03_validation_forecasts.csv
+**/day03_final_test_forecasts.csv
+**/day03_validation_execution_log.csv
+**/day03_final_test_execution_log.csv
+
+# Private M5 derived datasets
+**/day03_product_forecast_errors.csv
+**/day03_research_summary_private.json
+
+# Historical research archives
+*.zip
+
+# Credentials
+kaggle.json
+.env
+.env.*
