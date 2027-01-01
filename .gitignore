@@ -275,3 +275,24 @@ __pycache__/
 kaggle.json
 .env
 .env.*
+
+# Day 4 restricted machine learning artifacts
+**/day04_training_features.csv
+**/day04_final_training_features.csv
+**/day04_validation_forecasts.csv
+**/day04_final_test_forecasts.csv
+**/day04_validation_execution_log.csv
+**/day04_final_test_execution_log.csv
+
+# Private model artifacts
+*.joblib
+*.pkl
+*.pickle
+
+# Private archives
+*.zip
+
+# Credentials
+.env
+.env.*
+kaggle.json
