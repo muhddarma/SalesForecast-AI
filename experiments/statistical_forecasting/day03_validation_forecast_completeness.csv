@@ -1,0 +1,8 @@
+model,successful_series,failed_series,expected_series,complete
+holt_linear,20,0,20,True
+holt_winters,20,0,20,True
+moving_average,20,0,20,True
+naive,20,0,20,True
+sarima,20,0,20,True
+seasonal_naive,20,0,20,True
+simple_exponential_smoothing,20,0,20,True

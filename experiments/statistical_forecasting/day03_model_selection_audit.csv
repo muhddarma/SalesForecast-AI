@@ -1,0 +1,15 @@
+check,passed
+Validation forecasts generated,True
+Validation leaderboard generated,True
+Common product comparison generated,True
+At least five common products,True
+Selected model belongs to registry,True
+Selection based on validation,True
+Test excluded from model selection,True
+Final selected model evaluated,True
+All twenty test series completed,True
+All test forecasts nonnegative,True
+Test predictions finite,True
+Test predictions cover 28 horizons,True
+Validation model leaderboard finite,True
+Final test metrics finite,True

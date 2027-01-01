@@ -1,0 +1,14 @@
+limitation_id,limitation,description
+L01,Restricted product subset,Only twenty relatively active product series.
+L02,Single store,The experiment is restricted to CA_1.
+L03,Single category,Only FOODS products are included.
+L04,Historical observations,Historical retail patterns may not reflect current conditions.
+L05,Limited SARIMA search,One initial SARIMA configuration is investigated.
+L06,Model convergence,Optimization warnings and fitting failures may affect model availability.
+L07,Additive seasonality,The Holt-Winters model uses additive seasonality.
+L08,Forecast clipping,Negative forecasts are clipped to zero because the target represents unit sales.
+L09,Validation selection,The selected model is optimized for the specific validation subset.
+L10,No uncertainty analysis,Forecast interval coverage is not the principal investigation in Day 3.
+L11,Observed sales,Observed unit sales are not necessarily unconstrained demand.
+L12,External generalization,Performance on this subset does not establish performance across all retail environments.
+L13,Forecast horizon,The principal comparison uses a fixed 28-day forecast horizon.

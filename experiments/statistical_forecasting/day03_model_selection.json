@@ -1,0 +1,10 @@
+{
+  "selection_method": "Minimum validation WAPE on the common successful product subset.",
+  "primary_metric": "WAPE",
+  "secondary_metric": "RMSE",
+  "selected_model": "moving_average",
+  "common_product_count": 20,
+  "selected_validation_wape": 0.3892695246729698,
+  "test_data_used_for_selection": false,
+  "test_metrics_available_at_selection": false
+}

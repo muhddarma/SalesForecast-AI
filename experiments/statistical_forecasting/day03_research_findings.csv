@@ -1,0 +1,7 @@
+finding_id,topic,finding
+F01,Validation forecasting,The lowest validation WAPE was achieved by moving_average.
+F02,Validation performance,The lowest validation model WAPE was 38.9270%.
+F03,Model execution,7 of seven models completed forecasts for all twenty products.
+F04,Forecast selection,The selected validation model was moving_average.
+F05,Final test evaluation,The selected model generated 560 final test predictions.
+F06,Test WAPE,The selected model recorded 31.0754% final test WAPE.

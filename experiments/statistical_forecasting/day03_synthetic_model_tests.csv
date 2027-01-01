@@ -1,0 +1,8 @@
+model,forecast_length,finite,nonnegative,passed,elapsed_seconds
+naive,28,True,True,True,0.00010239300002012897
+seasonal_naive,28,True,True,True,6.293100000220875e-05
+moving_average,28,True,True,True,6.441099992571253e-05
+simple_exponential_smoothing,28,True,True,True,0.048862761000009414
+holt_linear,28,True,True,True,0.08735342399995716
+holt_winters,28,True,True,True,0.41674729399994703
+sarima,28,True,True,True,0.6143900660000554

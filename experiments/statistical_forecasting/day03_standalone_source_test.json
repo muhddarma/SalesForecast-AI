@@ -1,0 +1,9 @@
+{
+  "forecast_naive": 28,
+  "forecast_seasonal_naive": 28,
+  "forecast_moving_average": 28,
+  "forecast_ses": 28,
+  "forecast_holt": 28,
+  "forecast_holt_winters": 28,
+  "forecast_sarima": 28
+}

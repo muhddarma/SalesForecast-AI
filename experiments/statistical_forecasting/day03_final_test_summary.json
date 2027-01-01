@@ -1,0 +1,12 @@
+{
+  "selected_model": "moving_average",
+  "products_evaluated": 20,
+  "observations": 560,
+  "mae": 6.422066326530612,
+  "rmse": 10.053587287477976,
+  "wape": 0.31075409512288454,
+  "wape_percentage": 31.075409512288456,
+  "macro_mase": 0.6257710535573655,
+  "macro_rmsse": 0.5480373181338699,
+  "bias": -0.9696428571428571
+}

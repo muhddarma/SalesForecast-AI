@@ -1,0 +1,51 @@
+{
+  "research_day": 3,
+  "dataset": "Walmart M5",
+  "analysis_series": 20,
+  "training_days": 1885,
+  "validation_days": 28,
+  "test_days": 28,
+  "forecast_horizon": 28,
+  "forecast_protocol": "Fixed origin",
+  "models": [
+    "naive",
+    "seasonal_naive",
+    "moving_average",
+    "simple_exponential_smoothing",
+    "holt_linear",
+    "holt_winters",
+    "sarima"
+  ],
+  "sarima_order": [
+    1,
+    0,
+    0
+  ],
+  "sarima_seasonal_order": [
+    1,
+    0,
+    0,
+    7
+  ],
+  "selection_metric": "Validation WAPE",
+  "selection_scope": "Common successfully forecast product subset",
+  "negative_forecast_policy": "Clip forecasts to zero for nonnegative unit sales",
+  "final_test_policy": "Refit selected model using training plus validation history and evaluate test once.",
+  "metrics": [
+    "MAE",
+    "RMSE",
+    "WAPE",
+    "MASE",
+    "RMSSE",
+    "Bias"
+  ],
+  "models_trained": 0,
+  "statistical_models_fitted": 0,
+  "forecasting_models_executed": 7,
+  "neural_networks_trained": 0,
+  "successful_validation_model_series_fits": 140,
+  "failed_validation_model_series_fits": 0,
+  "final_selected_model": "moving_average",
+  "final_test_forecasts": 560,
+  "final_test_evaluation_completed": true
+}

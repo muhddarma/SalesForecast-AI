@@ -1,0 +1,42 @@
+{
+  "project": "SalesForecast-AI",
+  "research_day": 3,
+  "random_seed": 42,
+  "series_count": 20,
+  "training_days": 1885,
+  "validation_days": 28,
+  "test_days": 28,
+  "forecast_horizon": 28,
+  "seasonal_period": 7,
+  "moving_average_window": 28,
+  "holt_damped_trend": true,
+  "holt_winters_trend": "add",
+  "holt_winters_seasonal": "add",
+  "sarima_order": [
+    1,
+    0,
+    0
+  ],
+  "sarima_seasonal_order": [
+    1,
+    0,
+    0,
+    7
+  ],
+  "sarima_max_iterations": 50,
+  "sarima_enforce_stationarity": false,
+  "sarima_enforce_invertibility": false,
+  "selection_metric": "validation_WAPE",
+  "nonnegative_forecasts": true,
+  "models": [
+    "naive",
+    "seasonal_naive",
+    "moving_average",
+    "simple_exponential_smoothing",
+    "holt_linear",
+    "holt_winters",
+    "sarima"
+  ],
+  "test_policy": "Final test evaluation occurs after validation-based model selection.",
+  "figure_dpi": 300
+}

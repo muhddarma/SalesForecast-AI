@@ -1,0 +1,5 @@
+test,passed
+Perfect forecast,True
+Forecast above actual,True
+Forecast below actual,True
+Insufficient scaling history rejected,True
