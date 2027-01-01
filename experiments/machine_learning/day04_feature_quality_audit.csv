@@ -1,0 +1,15 @@
+feature,dtype,missing_values,unique_values,finite
+lag_1,float64,0,228,True
+lag_7,float64,0,228,True
+lag_14,float64,0,228,True
+lag_28,float64,0,229,True
+rolling_mean_7,float64,0,924,True
+rolling_mean_28,float64,0,2677,True
+rolling_std_7,float64,0,9307,True
+rolling_std_28,float64,0,26500,True
+weekday,int64,0,7,True
+month,int64,0,12,True
+day_of_year,int64,0,366,True
+is_weekend,int64,0,2,True
+id,object,0,20,True
+target,float64,0,228,True

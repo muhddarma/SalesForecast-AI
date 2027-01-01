@@ -1,0 +1,11 @@
+test,passed
+Lag features correct,True
+Rolling mean correct,True
+Calendar features correct,True
+Product identity preserved,True
+Recursive forecast length,True
+Recursive predictions nonnegative,True
+Recursive predictions finite,True
+Evaluation MAE,True
+Evaluation RMSE,True
+Five models registered,True

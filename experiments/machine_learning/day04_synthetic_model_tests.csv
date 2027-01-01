@@ -1,0 +1,6 @@
+model,forecast_length,finite,nonnegative,passed,elapsed_seconds,error
+ridge,28,True,True,True,0.00315533399952983,
+random_forest,28,True,True,True,0.06144898500042473,
+extra_trees,28,True,True,True,0.06034051400001772,
+hist_gradient_boosting,28,True,True,True,0.010020974000326532,
+xgboost,28,True,True,True,0.022369928999978583,

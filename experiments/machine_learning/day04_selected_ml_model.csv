@@ -1,0 +1,3 @@
+model_family,selected_model,validation_wape,selected
+Statistical,moving_average,0.3892695246729698,False
+Machine Learning,xgboost,0.36996360484946345,True

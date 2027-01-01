@@ -1,0 +1,10 @@
+finding_id,topic,finding
+F01,Feature engineering,"37,140 supervised training examples were generated."
+F02,Feature inventory,The encoded model contains 32 features.
+F03,Machine learning,5 machine learning models trained successfully.
+F04,Validation comparison,xgboost achieved the lowest WAPE among the evaluated machine learning models.
+F05,Model selection,The validation-selected ML model was xgboost.
+F06,Statistical comparison,The best statistical model was moving_average.
+F07,Final evaluation,The selected ML model generated 560 test predictions.
+F08,Test performance,Final test WAPE was 28.5312%.
+F09,Feature importance,32 feature importance estimates were generated.

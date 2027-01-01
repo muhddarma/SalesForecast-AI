@@ -1,0 +1,16 @@
+{
+  "selected_ml_model": "xgboost",
+  "validation_metric": "WAPE",
+  "selected_validation_wape": 0.36996360484946345,
+  "complete_ml_models": [
+    "extra_trees",
+    "hist_gradient_boosting",
+    "random_forest",
+    "ridge",
+    "xgboost"
+  ],
+  "best_statistical_model": "moving_average",
+  "best_statistical_validation_wape": 0.3892695246729698,
+  "selection_uses_test_data": false,
+  "selection_protocol": "Select the lowest validation WAPE among machine learning models that successfully forecast all twenty products."
+}

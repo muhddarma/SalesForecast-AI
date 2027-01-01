@@ -1,0 +1,34 @@
+{
+  "project": "SalesForecast-AI",
+  "research_day": 4,
+  "random_seed": 42,
+  "series_count": 20,
+  "training_end": 1885,
+  "validation_end": 1913,
+  "test_end": 1941,
+  "forecast_horizon": 28,
+  "lag_features": [
+    1,
+    7,
+    14,
+    28
+  ],
+  "rolling_windows": [
+    7,
+    28
+  ],
+  "feature_selection": "Training-only feature generation",
+  "forecast_method": "Recursive fixed-origin",
+  "models": [
+    "ridge",
+    "random_forest",
+    "extra_trees",
+    "hist_gradient_boosting",
+    "xgboost"
+  ],
+  "validation_selection_metric": "WAPE",
+  "test_usage": "Final post-selection evaluation only",
+  "nonnegative_forecasts": true,
+  "readme_updates": false,
+  "figure_dpi": 300
+}

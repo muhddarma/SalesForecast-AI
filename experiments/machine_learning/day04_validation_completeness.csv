@@ -1,0 +1,6 @@
+model,successful_products,failed_products,complete
+extra_trees,20,0,True
+hist_gradient_boosting,20,0,True
+random_forest,20,0,True
+ridge,20,0,True
+xgboost,20,0,True

@@ -1,0 +1,14 @@
+limitation_id,limitation,description
+L01,Limited product sample,Only twenty selected products were included.
+L02,Single store,The research is restricted to CA_1.
+L03,Single category,Only FOODS products were evaluated.
+L04,Recursive error accumulation,Errors may accumulate across the 28-day horizon.
+L05,Feature selection,The selected lags and rolling windows are not globally optimal.
+L06,Calendar feature restrictions,Only known calendar variables are used.
+L07,Future price availability,Future selling prices are excluded.
+L08,Global model assumptions,Shared learning across products may not suit every product series.
+L09,Hyperparameter search,The initial model configurations are not exhaustively optimized.
+L10,Forecast clipping,Negative predictions are clipped to zero for unit-sales forecasts.
+L11,Feature importance,Importance estimates do not establish causality.
+L12,Historical retail data,Historical Walmart behaviour may not generalize to current markets.
+L13,Validation selection,The selected model is specific to the experimental validation subset.

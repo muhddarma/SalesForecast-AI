@@ -1,0 +1,43 @@
+{
+  "research_day": 4,
+  "dataset": "Walmart M5",
+  "series_count": 20,
+  "training_days": 1885,
+  "validation_days": 28,
+  "test_days": 28,
+  "forecast_horizon": 28,
+  "model_family": "Global machine learning",
+  "models": [
+    "ridge",
+    "random_forest",
+    "extra_trees",
+    "hist_gradient_boosting",
+    "xgboost"
+  ],
+  "feature_types": [
+    "Lag features",
+    "Rolling means",
+    "Rolling standard deviations",
+    "Calendar variables",
+    "Product identity"
+  ],
+  "lag_windows": [
+    1,
+    7,
+    14,
+    28
+  ],
+  "rolling_windows": [
+    7,
+    28
+  ],
+  "forecast_method": "Recursive fixed-origin",
+  "selection_metric": "Validation WAPE",
+  "test_policy": "Final test evaluation after validation model selection and refitting.",
+  "future_actuals_used_in_recursion": false,
+  "future_selling_prices_used": false,
+  "permutation_importance_partition": "Validation",
+  "figure_dpi": 300,
+  "source_modules": 13,
+  "models_trained": 5
+}

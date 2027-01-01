@@ -1,0 +1,8 @@
+{
+  "feature_count": 13,
+  "forecast_count": 28,
+  "forecast_finite": true,
+  "forecast_nonnegative": true,
+  "mae": 0.0,
+  "model_count": 5
+}

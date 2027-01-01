@@ -1,0 +1,6 @@
+{
+  "test": "Future target exclusion",
+  "passed": true,
+  "feature_count": 13,
+  "future_targets_in_features": false
+}

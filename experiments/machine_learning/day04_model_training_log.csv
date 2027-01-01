@@ -1,0 +1,6 @@
+model,status,training_rows,feature_count,training_seconds
+ridge,success,37140,32,0.0813966230002734
+random_forest,success,37140,32,43.50426894500015
+extra_trees,success,37140,32,13.936782090999714
+hist_gradient_boosting,success,37140,32,1.124666989999696
+xgboost,success,37140,32,0.9398320579998654
